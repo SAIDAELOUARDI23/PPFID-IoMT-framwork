@@ -26,6 +26,7 @@ PPFID-IoMT integrates the following components:
 
 ## 📂 Project Structure
 
+<<<<<<< HEAD
 Suggested organization:
 
 | Folder or file | Contents |
@@ -74,6 +75,18 @@ Run the experiment scripts or notebooks for the selected dataset to execute the 
 Run the corresponding evaluation scripts or notebooks to assess detection performance, privacy resilience, and computational efficiency.
 
 **Add the exact evaluation commands here before publishing.**
+=======
+The repository currently contains the following Jupyter notebooks and documentation files:
+
+| File | Description |
+|---|---|
+| `IoMT_TrafficData_Preprocessing.ipynb` | Data preprocessing and preparation for the IoMT-TrafficData dataset |
+| `MedSec25_Data_Preprocessing.ipynb` | Data preprocessing and preparation for the MedSec-25 dataset |
+| `ppfid-iomt-framework.ipynb` | Implementation of the proposed PPFID-IoMT framework, including the CGAN component |
+| `ppfid-iomt-framework-without-CGAN.ipynb` | Implementation of the PPFID-IoMT framework without the CGAN component |
+| `README.md` | Project overview, documentation, and usage instructions |
+
+>>>>>>> 9d06407fffcb0878488021432784f4488b46932e
 
 ## 📊 Datasets
 
@@ -81,6 +94,7 @@ The framework is evaluated on:
 
 | Dataset | Access |
 |---|---|
+<<<<<<< HEAD
 | IoMT-TrafficData | Add the official dataset URL and preparation instructions |
 | MedSec-25 | Add the official dataset URL and preparation instructions |
 
@@ -113,6 +127,14 @@ For each experiment, document:
 - Communication rounds, local epochs, batch sizes, and learning rates.
 - Model architectures and optimization settings.
 - Attack configurations and evaluation procedures.
+=======
+| IoMT-TrafficData | https://www.kaggle.com/datasets/abhinavmangalore/iomt-traffic-data|
+| MedSec-25 | https://www.kaggle.com/datasets/abdullah001234/medsec-25-iomt-cybersecurity-dataset |
+
+Dataset files should be obtained separately unless their redistribution is permitted.
+
+
+>>>>>>> 9d06407fffcb0878488021432784f4488b46932e
 
 ## 📄 Citation
 
@@ -120,5 +142,8 @@ Add the paper's citation and BibTeX entry when available.
 
 ## 📜 License
 
+<<<<<<< HEAD
 Add the chosen code license in a `LICENSE` file.
 Dataset licenses and access conditions apply separately.
+=======
+>>>>>>> 9d06407fffcb0878488021432784f4488b46932e
